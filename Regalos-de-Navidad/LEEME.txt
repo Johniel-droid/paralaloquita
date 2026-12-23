@@ -1,0 +1,15 @@
+Regalos de Navidad - Polo Norte / Villa Cuero
+
+Cómo abrirlo:
+- Descomprime la carpeta completa (no muevas index.html fuera de ella; la carpeta "audio" debe quedar al lado).
+- Para que suene la música y las voces, ábrelo desde un servidor web (por ejemplo GitHub Pages, Netlify o
+  "python -m http.server" dentro de esta carpeta). Si abres index.html con doble clic, la página funciona
+  pero algunos navegadores bloquean los audios cargados desde archivos locales.
+
+Contenido:
+- index.html  -> toda la página (dibujos, animaciones y lógica).
+- audio/      -> musica.mp3 (fondo), musica2-4.mp3 y dembow.mp3 (bailes de Cuero), santa1.mp3 y santa3.mp3 (voces de Santa).
+
+Para cambiar el nombre de ella o los mensajes de los regalos, busca en index.html la línea:
+  const NOMBRE = "";
+y el bloque "const gifts = [" que está justo debajo.
